@@ -1,0 +1,479 @@
+import { useState } from 'react';
+import { Play } from 'lucide-react';
+import { ConvexaCover } from './components/ConvexaCover';
+import { CrimsonWaveBackground } from './components/CrimsonWaveBackground';
+import { TeachingSection } from './components/TeachingSection';
+import { VideoModal } from './components/VideoModal';
+import { SCHOLAR_CITATIONS } from './data/portfolioData';
+
+const TALK_VIDEO = {
+  title: 'AI in Healthcare Rounds with Mason Kadem',
+  subtitle:
+    'Using AI in clinic and large-scale research · McMaster University Heersink School & DeGroote Hub',
+  youtubeId: 'Gi_ymHMMfyM',
+  youtubeUrl: 'https://www.youtube.com/watch?v=Gi_ymHMMfyM',
+  thumbnailSrc: './yt-healthcare-rounds.jpg',
+};
+
+const QUICK_LINKS = [
+  {
+    label: 'Google Scholar',
+    href: 'https://scholar.google.com/citations?user=DFb3ztIAAAAJ',
+    external: true,
+  },
+  { label: 'CV', href: './assets/aistudio/Mason_Kadem_CV__2027___2__b92db5e1.pdf', external: true },
+  {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/mkadem',
+    external: true,
+  },
+  {
+    label: 'Textbook',
+    href: 'https://campusebookstore.com/searchproduct/ebookdetail.aspx?ID=9740529',
+    external: true,
+  },
+  {
+    label: 'Game',
+    href: 'https://convexa.researchonline.ca',
+    external: true,
+  },
+];
+
+function CiteGroup({ nums }: { nums: number[] }) {
+  return (
+    <span className="font-mono text-[13px] text-slate-500 whitespace-nowrap">
+      [
+      {nums.map((num, index) => {
+        const paper = SCHOLAR_CITATIONS[num];
+        if (!paper) return null;
+        return (
+          <span key={num}>
+            <a
+              href={paper.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={`${paper.title} (${paper.venue}, ${paper.year})`}
+              className="text-teal-800 hover:text-teal-950 underline underline-offset-2 decoration-teal-800/35 hover:decoration-teal-800 transition-colors"
+            >
+              {num}
+            </a>
+            {index < nums.length - 1 && ', '}
+          </span>
+        );
+      })}
+      ]
+    </span>
+  );
+}
+
+export default function App() {
+  const [portraitFailed, setPortraitFailed] = useState(false);
+  const [talkThumbFailed, setTalkThumbFailed] = useState(false);
+  const [videoModalOpen, setVideoModalOpen] = useState(false);
+
+  return (
+    <div id="top" className="min-h-screen bg-white text-slate-900">
+      {/* Centered Hero & Bio over calm laminar silk wave backdrop */}
+      <section
+        aria-labelledby="bio-heading"
+        className="relative overflow-hidden pt-11 sm:pt-14 pb-11"
+      >
+        <CrimsonWaveBackground />
+
+        <div className="relative z-10 max-w-[700px] mx-auto px-6">
+          {/* Compact Side-by-Side Portrait, Name, Subtitle & Links */}
+          <div className="flex flex-col sm:flex-row items-center gap-5 sm:gap-7">
+            <div className="w-28 h-28 sm:w-32 sm:h-32 shrink-0 rounded-full overflow-hidden border border-teal-800/15 bg-slate-100 shadow-xs">
+              {portraitFailed ? (
+                <div className="w-full h-full flex items-center justify-center font-serif text-2xl text-slate-600">
+                  MK
+                </div>
+              ) : (
+                <img
+                  src="./mason-portrait.jpg"
+                  alt="Mason Kadem"
+                  referrerPolicy="no-referrer"
+                  onError={() => setPortraitFailed(true)}
+                  className="w-full h-full object-cover object-top"
+                />
+              )}
+            </div>
+
+            <div className="min-w-0 text-center sm:text-left">
+              <h1
+                id="bio-heading"
+                className="font-serif text-[2.35rem] sm:text-[2.65rem] font-normal tracking-[-0.028em] text-slate-950 leading-[1.08] [font-optical-sizing:auto]"
+              >
+                Mason Kadem
+              </h1>
+
+              <p className="mt-1.5 text-[14.5px] text-slate-700 leading-snug">
+                CIHR PhD Scholar at McMaster University
+              </p>
+
+              <div className="mt-2.5 space-y-1 text-[13.5px] text-slate-800">
+                <p>
+                  <a
+                    href="mailto:mason.kadem@gmail.com"
+                    className="font-mono text-[12.5px] text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+                  >
+                    mason.kadem@gmail.com
+                  </a>
+                </p>
+
+                <p className="leading-relaxed">
+                  {QUICK_LINKS.map((link, index) => (
+                    <span key={link.label}>
+                      <a
+                        href={link.href}
+                        target={link.external ? '_blank' : undefined}
+                        rel={link.external ? 'noopener noreferrer' : undefined}
+                        className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800 transition-colors"
+                      >
+                        {link.label}
+                      </a>
+                      {index < QUICK_LINKS.length - 1 && (
+                        <span
+                          aria-hidden="true"
+                          className="mx-2 text-slate-300"
+                        >
+                          ·
+                        </span>
+                      )}
+                    </span>
+                  ))}
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Bio Blurb */}
+          <div className="mt-7 space-y-3.5 text-[14.5px] leading-[1.68] text-slate-800">
+            <p>
+              I am an AI researcher, entrepreneur, and educator who received
+              Computer Science PhD training in AI at{' '}
+              <a
+                href="https://www.mcmaster.ca"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+              >
+                McMaster University
+              </a>
+              . I am
+              the Founder of{' '}
+              <a
+                href="https://researchonline.ca"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+              >
+                Ro (SaferHealth AI)
+              </a>
+              , supported by a{' '}
+              <a
+                href="https://healthinnovation.mcmaster.ca/residency-alumnus-awarded-90000-by-mitacs/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+              >
+                $90,000 MITACS Accelerate Entrepreneur Award
+              </a>
+              . I was the Head of AI at{' '}
+              <a
+                href="https://vascularai.ca"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+              >
+                Vascular AI
+              </a>
+              , sit on the Program Advisory Council for Digital Health, and was
+              formerly a Professor of Computer Science and Digital Health.
+            </p>
+
+            <p>
+              My research centers on mechanistic interpretability, physiological
+              signal fusion, hemodynamics, and cognition. Drawing on deep domain
+              expertise in hemodynamics and cognition, I develop methods to
+              understand neural networks, strengthen physiological signal
+              fusion, and discover neural circuits, contributing to AI safety
+              broadly and in health AI.
+            </p>
+
+            <p>
+              I have been awarded the CIHR Doctoral Award ($120,000), a Vanier
+              nomination, the 1st Place Computing and Software Technical Award,
+              a People&rsquo;s Choice Award, and a{' '}
+              <a
+                href="https://pubmed.ncbi.nlm.nih.gov/35015648/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+              >
+                Featured Paper Award
+              </a>
+              . I have also filed a U.S. provisional patent, raised over
+              $210,000 in independent research and commercialization funding,
+              published across impactful journals and conferences in AI,
+              biomedical engineering, and neuroscience, and authored{' '}
+              <a
+                href="https://campusebookstore.com/searchproduct/ebookdetail.aspx?ID=9740529"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+              >
+                Pearls and Perils of Machine Learning
+              </a>
+              , adopted across five academic courses.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <main className="max-w-[700px] mx-auto px-6">
+        {/* Research Overview with inline Google Scholar paper citations */}
+        <section
+          id="research"
+          aria-labelledby="research-heading"
+          className="py-12 border-t border-slate-200/80"
+        >
+          <h2
+            id="research-heading"
+            className="font-serif text-2xl font-medium tracking-tight text-slate-900 text-center mb-6"
+          >
+            Research Overview
+          </h2>
+
+          <div className="space-y-3.5 text-[14.5px] leading-[1.68] text-slate-800">
+            <p>
+              Neural networks are growing more capable on their own, but we do
+              not understand their neural mechanisms. Understanding these
+              mechanisms&rsquo; decision-making processes, or mechanistic
+              interpretability, enables (1) accountability and control in
+              high-stakes domains, (2) the study of digital brains and the
+              emergence of cognition, and (3) discovery of new knowledge when AI
+              systems outperform humans. My technical work focuses on
+              mechanistic interpretability <CiteGroup nums={[1, 2, 3]} /> and
+              domain-informed neural modelling grounded in hemodynamics and
+              cognition <CiteGroup nums={[2, 7, 8, 9, 10, 11]} />.
+            </p>
+
+            <p>
+              In healthcare, AI is outperforming clinicians on diagnostic tasks
+              yet is rarely trusted in clinical settings. I build rigorous
+              black-box and white-box methods to open the black box of health
+              AI, spanning wearable and ambient sensing{' '}
+              <CiteGroup nums={[2, 3, 4]} /> as well as interpretable clinical
+              decision support and human–AI collaboration{' '}
+              <CiteGroup nums={[5, 6]} />.
+            </p>
+          </div>
+        </section>
+
+        {/* Book & Teaching */}
+        <TeachingSection />
+
+        {/* Convexa Math Game Feature */}
+        <section
+          id="convexa"
+          aria-labelledby="convexa-heading"
+          className="py-12 border-t border-slate-200/80"
+        >
+          <h2
+            id="convexa-heading"
+            className="font-serif text-2xl font-medium tracking-tight text-slate-900 text-center mb-8"
+          >
+            Interactive Math Game
+          </h2>
+
+          <article className="flex flex-col sm:flex-row items-center sm:items-start gap-7">
+            <ConvexaCover />
+
+            <div className="min-w-0 text-center sm:text-left">
+              <h3 className="font-serif text-xl font-medium text-slate-900 leading-snug">
+                <a
+                  href="https://convexa.researchonline.ca"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-teal-800 transition-colors"
+                >
+                  Convexa · Math Composition Deckbuilder
+                </a>
+              </h3>
+
+              <p className="mt-2 text-[14.5px] leading-[1.68] text-slate-800">
+                A roguelike math deckbuilder I created.
+              </p>
+
+              <div className="mt-3 text-xs font-mono">
+                <a
+                  href="https://convexa.researchonline.ca"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800 transition-colors"
+                >
+                  [Play at convexa.researchonline.ca]
+                </a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        {/* Talks & Media */}
+        <section
+          id="talks"
+          aria-labelledby="talks-heading"
+          className="py-12 border-t border-slate-200/80"
+        >
+          <h2
+            id="talks-heading"
+            className="font-serif text-2xl font-medium tracking-tight text-slate-900 text-center mb-8"
+          >
+            Talks &amp; Media
+          </h2>
+
+          <div className="space-y-6">
+            <article className="flex flex-col sm:flex-row items-start gap-5">
+              <button
+                type="button"
+                onClick={() => setVideoModalOpen(true)}
+                aria-label="Play AI in Healthcare Rounds with Mason Kadem"
+                className="group relative w-full sm:w-48 aspect-video shrink-0 rounded-md overflow-hidden border border-slate-200 bg-slate-900 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-800"
+              >
+                {talkThumbFailed ? (
+                  <div className="w-full h-full flex items-center justify-center text-xs font-mono text-white">
+                    Watch Talk
+                  </div>
+                ) : (
+                  <img
+                    src={TALK_VIDEO.thumbnailSrc}
+                    alt="AI in Healthcare Rounds with Mason Kadem"
+                    referrerPolicy="no-referrer"
+                    onError={() => setTalkThumbFailed(true)}
+                    className="w-full h-full object-cover transition-transform duration-200 group-hover:scale-[1.03]"
+                  />
+                )}
+                <span className="absolute right-2 bottom-2 inline-flex items-center justify-center w-7 h-7 rounded-full bg-slate-950/80 text-white">
+                  <Play className="w-3.5 h-3.5 fill-current ml-0.5" />
+                </span>
+              </button>
+
+              <div className="min-w-0">
+                <h3 className="text-[15.5px] font-medium text-slate-900 leading-snug">
+                  <a
+                    href={TALK_VIDEO.youtubeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-teal-800 transition-colors"
+                  >
+                    {TALK_VIDEO.title}
+                  </a>
+                </h3>
+                <p className="mt-1 text-sm leading-relaxed text-slate-700">
+                  {TALK_VIDEO.subtitle}
+                </p>
+                <div className="mt-1.5 flex items-center gap-4 text-xs font-mono">
+                  <button
+                    type="button"
+                    onClick={() => setVideoModalOpen(true)}
+                    className="text-teal-800 hover:text-teal-950 underline underline-offset-3 decoration-teal-800/35 hover:decoration-teal-800 cursor-pointer"
+                  >
+                    [Watch Video]
+                  </button>
+                  <a
+                    href={TALK_VIDEO.youtubeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-slate-500 hover:text-slate-900"
+                  >
+                    [YouTube]
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article>
+              <h3 className="text-[15.5px] font-medium text-slate-900 leading-snug">
+                NSERC CREATE sMAP Podcast · Host
+              </h3>
+              <p className="mt-1 text-sm leading-relaxed text-slate-700">
+                Host of McMaster University&rsquo;s{' '}
+                <em className="italic">Rethinking Mobility in Aging</em> podcast
+                series on Apple Podcasts, interviewing faculty and graduate
+                researchers on aging, mobility, and human-centered technology.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer className="border-t border-slate-200/80 mt-6">
+        <div className="max-w-[700px] mx-auto px-6 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-slate-500">
+          <span>Mason Kadem · Dundas, Ontario</span>
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+            <a
+              href="mailto:mason.kadem@gmail.com"
+              className="hover:text-teal-800 transition-colors"
+            >
+              Email
+            </a>
+            <span aria-hidden="true" className="text-slate-300">
+              ·
+            </span>
+            <a
+              href="./assets/aistudio/Mason_Kadem_CV__2027___2__b92db5e1.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-teal-800 transition-colors"
+            >
+              CV
+            </a>
+            <span aria-hidden="true" className="text-slate-300">
+              ·
+            </span>
+            <a
+              href="https://scholar.google.com/citations?user=DFb3ztIAAAAJ"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-teal-800 transition-colors"
+            >
+              Scholar
+            </a>
+            <span aria-hidden="true" className="text-slate-300">
+              ·
+            </span>
+            <a
+              href="https://www.linkedin.com/in/mkadem"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-teal-800 transition-colors"
+            >
+              LinkedIn
+            </a>
+            <span aria-hidden="true" className="text-slate-300">
+              ·
+            </span>
+            <a
+              href="https://convexa.researchonline.ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-teal-800 transition-colors"
+            >
+              Game
+            </a>
+          </div>
+        </div>
+      </footer>
+
+      <VideoModal
+        isOpen={videoModalOpen}
+        onClose={() => setVideoModalOpen(false)}
+        title={TALK_VIDEO.title}
+        subtitle={TALK_VIDEO.subtitle}
+        youtubeId={TALK_VIDEO.youtubeId}
+        youtubeUrl={TALK_VIDEO.youtubeUrl}
+      />
+    </div>
+  );
+}
