@@ -14,7 +14,7 @@ export function TeachingSection() {
     >
       <h2
         id="book-heading"
-        className="font-serif text-2xl font-medium tracking-tight text-slate-900 text-center mb-8"
+        className="font-serif text-[1.65rem] sm:text-[1.75rem] font-normal tracking-tight text-slate-900 text-center mb-8"
       >
         Book &amp; Teaching
       </h2>
@@ -68,7 +68,7 @@ export function TeachingSection() {
             </a>
           </h3>
 
-          <p className="mt-2.5 text-[14.5px] leading-[1.68] text-slate-800">
+          <p className="mt-2.5 text-[16.5px] leading-[1.76] text-slate-800">
             An applied machine learning textbook focused on both foundational
             methods and real-world failure modes. Adopted across five academic
             courses I developed, including a current graduate course at McMaster

@@ -80,12 +80,12 @@ export default function App() {
       >
         <CrimsonWaveBackground />
 
-        <div className="relative z-10 max-w-[700px] mx-auto px-6">
+        <div className="relative z-10 max-w-[760px] mx-auto px-6">
           {/* Compact Side-by-Side Portrait, Name, Subtitle & Links */}
-          <div className="flex flex-col sm:flex-row items-center gap-5 sm:gap-7">
-            <div className="w-28 h-28 sm:w-32 sm:h-32 shrink-0 rounded-full overflow-hidden border border-teal-800/15 bg-slate-100 shadow-xs">
+          <div className="flex flex-col sm:flex-row items-center gap-6 sm:gap-8">
+            <div className="w-32 h-32 sm:w-36 sm:h-36 shrink-0 rounded-full overflow-hidden border border-teal-800/15 bg-slate-100 shadow-xs">
               {portraitFailed ? (
-                <div className="w-full h-full flex items-center justify-center font-serif text-2xl text-slate-600">
+                <div className="w-full h-full flex items-center justify-center font-serif text-3xl text-slate-600">
                   MK
                 </div>
               ) : (
@@ -102,20 +102,20 @@ export default function App() {
             <div className="min-w-0 text-center sm:text-left">
               <h1
                 id="bio-heading"
-                className="font-serif text-[2.35rem] sm:text-[2.65rem] font-normal tracking-[-0.028em] text-slate-950 leading-[1.08] [font-optical-sizing:auto]"
+                className="font-serif text-[2.5rem] sm:text-[2.95rem] font-normal tracking-[-0.028em] text-slate-950 leading-[1.06] [font-optical-sizing:auto]"
               >
                 Mason Kadem
               </h1>
 
-              <p className="mt-1.5 text-[14.5px] text-slate-700 leading-snug">
+              <p className="mt-1.5 text-[16px] text-slate-700 leading-snug">
                 CIHR PhD Scholar at McMaster University
               </p>
 
-              <div className="mt-2.5 space-y-1 text-[13.5px] text-slate-800">
+              <div className="mt-3 space-y-1.5 text-[15px] text-slate-800">
                 <p>
                   <a
                     href="mailto:mason.kadem@gmail.com"
-                    className="font-mono text-[12.5px] text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+                    className="font-mono text-[14px] text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
                   >
                     mason.kadem@gmail.com
                   </a>
@@ -148,7 +148,7 @@ export default function App() {
           </div>
 
           {/* Bio Blurb */}
-          <div className="mt-7 space-y-3.5 text-[14.5px] leading-[1.68] text-slate-800">
+          <div className="mt-8 space-y-4 text-[16.5px] leading-[1.76] text-slate-800">
             <p>
               I am an AI researcher, entrepreneur, and educator who received
               Computer Science PhD training in AI at{' '}
@@ -231,7 +231,7 @@ export default function App() {
         </div>
       </section>
 
-      <main className="max-w-[700px] mx-auto px-6">
+      <main className="max-w-[760px] mx-auto px-6">
         {/* Research Overview with inline Google Scholar paper citations */}
         <section
           id="research"
@@ -240,12 +240,12 @@ export default function App() {
         >
           <h2
             id="research-heading"
-            className="font-serif text-2xl font-medium tracking-tight text-slate-900 text-center mb-6"
+            className="font-serif text-[1.65rem] sm:text-[1.75rem] font-normal tracking-tight text-slate-900 text-center mb-6"
           >
             Research Overview
           </h2>
 
-          <div className="space-y-3.5 text-[14.5px] leading-[1.68] text-slate-800">
+          <div className="space-y-4 text-[16.5px] leading-[1.76] text-slate-800">
             <p>
               Neural networks are growing more capable on their own, but we do
               not understand their neural mechanisms. Understanding these
@@ -282,7 +282,7 @@ export default function App() {
         >
           <h2
             id="convexa-heading"
-            className="font-serif text-2xl font-medium tracking-tight text-slate-900 text-center mb-8"
+            className="font-serif text-[1.65rem] sm:text-[1.75rem] font-normal tracking-tight text-slate-900 text-center mb-8"
           >
             Interactive Math Game
           </h2>
@@ -302,7 +302,7 @@ export default function App() {
                 </a>
               </h3>
 
-              <p className="mt-2 text-[14.5px] leading-[1.68] text-slate-800">
+              <p className="mt-2 text-[16.5px] leading-[1.76] text-slate-800">
                 A roguelike math deckbuilder I created.
               </p>
 
@@ -328,7 +328,7 @@ export default function App() {
         >
           <h2
             id="talks-heading"
-            className="font-serif text-2xl font-medium tracking-tight text-slate-900 text-center mb-8"
+            className="font-serif text-[1.65rem] sm:text-[1.75rem] font-normal tracking-tight text-slate-900 text-center mb-8"
           >
             Talks &amp; Media
           </h2>
@@ -409,7 +409,7 @@ export default function App() {
       </main>
 
       <footer className="border-t border-slate-200/80 mt-6">
-        <div className="max-w-[700px] mx-auto px-6 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-slate-500">
+        <div className="max-w-[760px] mx-auto px-6 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-slate-500">
           <span>Mason Kadem · Dundas, Ontario</span>
           <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
             <a
