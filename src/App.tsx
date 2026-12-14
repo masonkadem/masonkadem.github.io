@@ -168,9 +168,9 @@ export default function App() {
                 rel="noopener noreferrer"
                 className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
               >
-                Ro (SaferHealth AI)
-              </a>
-              , supported by a{' '}
+                Ro
+              </a>{' '}
+              (safer health AI), supported by a{' '}
               <a
                 href="https://healthinnovation.mcmaster.ca/residency-alumnus-awarded-90000-by-mitacs/"
                 target="_blank"
