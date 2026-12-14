@@ -69,10 +69,7 @@ export function TeachingSection() {
           </h3>
 
           <p className="mt-2.5 text-[16.5px] leading-[1.76] text-slate-800">
-            An applied machine learning textbook focused on both foundational
-            methods and real-world failure modes. Adopted across five academic
-            courses I developed, including a current graduate course at McMaster
-            University, and recognized on Mohawk College National Authors Day.
+            A first-principles machine learning textbook.
           </p>
 
           <div className="mt-3.5 flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-2 text-xs font-mono">

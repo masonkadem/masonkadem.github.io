@@ -193,12 +193,10 @@ export default function App() {
             </p>
 
             <p>
-              My research centers on mechanistic interpretability, physiological
-              signal fusion, hemodynamics, and cognition. Drawing on deep domain
-              expertise in hemodynamics and cognition, I develop methods to
-              understand neural networks, strengthen physiological signal
-              fusion, and discover neural circuits, contributing to AI safety
-              broadly and in health AI.
+              I study how neural networks make decisions and how principles from
+              hemodynamics and cognition can make them more reliable. My work
+              spans mechanistic interpretability and physiological signal
+              fusion, contributing to AI safety across language and health AI.
             </p>
 
             <p>
@@ -215,7 +213,7 @@ export default function App() {
               </a>
               . I have also filed a U.S. provisional patent, raised over
               $210,000 in independent research and commercialization funding,
-              published across impactful journals and conferences in AI,
+              published across journals and conferences in AI,
               biomedical engineering, and neuroscience, and authored{' '}
               <a
                 href="https://campusebookstore.com/searchproduct/ebookdetail.aspx?ID=9740529"
@@ -248,24 +246,26 @@ export default function App() {
           <div className="space-y-4 text-[16.5px] leading-[1.76] text-slate-800">
             <p>
               Neural networks are growing more capable on their own, but we do
-              not understand their neural mechanisms. Understanding these
-              mechanisms&rsquo; decision-making processes, or mechanistic
-              interpretability, enables (1) accountability and control in
-              high-stakes domains, (2) the study of digital brains and the
-              emergence of cognition, and (3) discovery of new knowledge when AI
-              systems outperform humans. My technical work focuses on
-              mechanistic interpretability <CiteGroup nums={[1, 2, 3]} /> and
-              domain-informed neural modelling grounded in hemodynamics and
-              cognition <CiteGroup nums={[2, 7, 8, 9, 10, 11]} />.
+              not understand their internal mechanisms. Understanding how these
+              mechanisms drive decisions, or mechanistic interpretability,
+              enables (1) accountability and control in high-stakes domains, (2)
+              the study of digital brains and the emergence of cognition, and
+              (3) discovery of new knowledge when AI systems outperform humans.
+              Because biological systems have measurable ground-truth
+              mechanisms, my technical work combines mechanistic
+              interpretability <CiteGroup nums={[1, 2, 3]} /> with neural
+              architectures using inductive biases from hemodynamics{' '}
+              <CiteGroup nums={[2, 7, 8, 9]} /> and cognition{' '}
+              <CiteGroup nums={[10, 11]} /> across language and health AI.
             </p>
 
             <p>
               In healthcare, AI is outperforming clinicians on diagnostic tasks
-              yet is rarely trusted in clinical settings. I build rigorous
-              black-box and white-box methods to open the black box of health
-              AI, spanning wearable and ambient sensing{' '}
+              yet is rarely trusted in clinical settings. I build black-box and
+              white-box auditing methods for health AI, strengthening wearable
+              and ambient physiological signal fusion{' '}
               <CiteGroup nums={[2, 3, 4]} /> as well as interpretable clinical
-              decision support and human–AI collaboration{' '}
+              decision support and human-AI collaboration{' '}
               <CiteGroup nums={[5, 6]} />.
             </p>
           </div>
