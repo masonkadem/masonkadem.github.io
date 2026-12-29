@@ -160,8 +160,7 @@ export default function App() {
               >
                 McMaster University
               </a>
-              . I am
-              the Founder of{' '}
+              . I am the Co-Founder and Technical Lead at{' '}
               <a
                 href="https://researchonline.ca"
                 target="_blank"
@@ -170,16 +169,7 @@ export default function App() {
               >
                 Ro
               </a>{' '}
-              (safer health AI), supported by a{' '}
-              <a
-                href="https://healthinnovation.mcmaster.ca/residency-alumnus-awarded-90000-by-mitacs/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
-              >
-                $90,000 MITACS Accelerate Entrepreneur Award
-              </a>
-              . I was the Head of AI at{' '}
+              (safer health AI). I was an AI Researcher at{' '}
               <a
                 href="https://vascularai.ca"
                 target="_blank"
@@ -200,9 +190,17 @@ export default function App() {
             </p>
 
             <p>
-              I have been awarded the CIHR Doctoral Award ($120,000), a Vanier
-              nomination, the 1st Place Computing and Software Technical Award,
-              a People&rsquo;s Choice Award, and a{' '}
+              I have been awarded the CIHR Doctoral Award ($120,000), the{' '}
+              <a
+                href="https://healthinnovation.mcmaster.ca/residency-alumnus-awarded-90000-by-mitacs/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
+              >
+                MITACS Accelerate Entrepreneur Award
+              </a>{' '}
+              ($90,000), a Vanier nomination, the 1st Place Computing and
+              Software Technical Award, a People&rsquo;s Choice Award, and a{' '}
               <a
                 href="https://pubmed.ncbi.nlm.nih.gov/35015648/"
                 target="_blank"
