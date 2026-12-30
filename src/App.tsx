@@ -21,7 +21,7 @@ const QUICK_LINKS = [
     href: 'https://scholar.google.com/citations?user=DFb3ztIAAAAJ',
     external: true,
   },
-  { label: 'CV', href: './assets/aistudio/Mason_Kadem_CV_4c192771.pdf', external: true },
+  { label: 'CV', href: './assets/aistudio/Mason_Kadem_CV__3__719e8e93.pdf', external: true },
   {
     label: 'LinkedIn',
     href: 'https://www.linkedin.com/in/mkadem',
@@ -420,7 +420,7 @@ export default function App() {
               ·
             </span>
             <a
-              href="./assets/aistudio/Mason_Kadem_CV_4c192771.pdf"
+              href="./assets/aistudio/Mason_Kadem_CV__3__719e8e93.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-teal-800 transition-colors"
