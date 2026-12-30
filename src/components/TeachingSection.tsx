@@ -23,10 +23,10 @@ export function TeachingSection() {
       <div className="flex flex-col sm:flex-row items-center sm:items-start gap-7">
         {/* Actual Published Book Cover */}
         <a
-          href="https://campusebookstore.com/searchproduct/ebookdetail.aspx?ID=9740529"
+          href="https://campusebookstore.com/book/EBook/9740529?ID=9740529"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="View Pearls and Perils of Machine Learning on Campus eBookstore"
+          aria-label="View Pearls and Perils of Machine Learning (2nd ed.) on Campus eBookstore"
           className="group w-36 sm:w-40 shrink-0 aspect-[3/4] rounded-md overflow-hidden bg-slate-100 border border-slate-200/90 shadow-xs transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal-800"
         >
           {coverFailed ? (
@@ -41,13 +41,13 @@ export function TeachingSection() {
                 </p>
               </div>
               <p className="font-mono text-[9px] text-slate-400 pt-3 border-t border-slate-800">
-                Textbook
+                Second Edition
               </p>
             </div>
           ) : (
             <img
-              src="./pearls-and-perils-cover.jpg"
-              alt="Book cover of Pearls and Perils of Machine Learning by Mason Kadem"
+              src="./pearls-and-perils-cover.jpg?v=2"
+              alt="Second Edition book cover of Pearls and Perils of Machine Learning by Mason Kadem"
               referrerPolicy="no-referrer"
               onError={() => setCoverFailed(true)}
               className="w-full h-full object-cover"
@@ -59,12 +59,12 @@ export function TeachingSection() {
         <div className="min-w-0 text-center sm:text-left">
           <h3 className="font-serif text-xl font-medium text-slate-900 leading-snug">
             <a
-              href="https://campusebookstore.com/searchproduct/ebookdetail.aspx?ID=9740529"
+              href="https://campusebookstore.com/book/EBook/9740529?ID=9740529"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-teal-800 transition-colors"
             >
-              Pearls and Perils of Machine Learning
+              Pearls and Perils of Machine Learning (2nd ed.)
             </a>
           </h3>
 
@@ -74,7 +74,7 @@ export function TeachingSection() {
 
           <div className="mt-3.5 flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-2 text-xs font-mono">
             <a
-              href="https://campusebookstore.com/searchproduct/ebookdetail.aspx?ID=9740529"
+              href="https://campusebookstore.com/book/EBook/9740529?ID=9740529"
               target="_blank"
               rel="noopener noreferrer"
               className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800 transition-colors"

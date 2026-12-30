@@ -30,8 +30,8 @@ export const SCHOLAR_CITATIONS: Record<number, ScholarCitation> = {
   2: {
     num: 2,
     title: 'Cross-Site Transformers Are Robust Heart Rate Estimators',
-    venue: 'arXiv:2611.28366',
-    year: '2026',
+    venue: 'IEEE Sensors Applications Symposium (SAS) / arXiv:2611.28366',
+    year: '2027',
     href: 'https://arxiv.org/abs/2611.28366',
   },
   3: {
@@ -39,7 +39,7 @@ export const SCHOLAR_CITATIONS: Record<number, ScholarCitation> = {
     title: 'Mechanistically Interpretable Wearable-Based Sleep Staging',
     venue: 'IEEE Annual Congress on Artificial Intelligence of Things (AIoT)',
     year: '2025',
-    href: 'http://www.ieee-aiot.org/2025/accepted-papers.php',
+    href: 'https://ieeexplore.ieee.org/document/11416354',
   },
   4: {
     num: 4,
@@ -51,50 +51,58 @@ export const SCHOLAR_CITATIONS: Record<number, ScholarCitation> = {
   },
   5: {
     num: 5,
-    title: 'Human-Clinical AI Agent Collaboration',
-    venue: 'Proceedings of the AAAI Symposium Series',
-    year: '2025',
-    href: 'https://doi.org/10.1609/aaaiss.v6i1.36060',
-  },
-  6: {
-    num: 6,
     title: "XGBoost for Interpretable Alzheimer's Decision Support",
     venue: 'Proceedings of the AAAI Symposium Series',
     year: '2023',
     href: 'https://doi.org/10.1609/aaaiss.v1i1.27491',
+  },
+  6: {
+    num: 6,
+    title:
+      'An Ultrasound-Exclusive Non-Invasive Computational Diagnostic Framework for Personalized Cardiology of Aortic Valve Stenosis',
+    venue: 'Medical Image Analysis',
+    year: '2023',
+    href: 'https://doi.org/10.1016/j.media.2023.102795',
   },
   7: {
     num: 7,
     title:
       'Hemodynamic Modeling, Medical Imaging, and Machine Learning and Their Applications to Cardiovascular Interventions',
     venue: 'IEEE Reviews in Biomedical Engineering (Featured Article)',
-    year: '2023',
+    year: '2022',
     href: 'https://pubmed.ncbi.nlm.nih.gov/35015648/',
   },
   8: {
     num: 8,
+    title: 'Human-Clinical AI Agent Collaboration',
+    venue: 'Proceedings of the AAAI Symposium Series',
+    year: '2025',
+    href: 'https://doi.org/10.1609/aaaiss.v6i1.36060',
+  },
+  9: {
+    num: 9,
     title: 'Protocol-Dependence of Middle Cerebral Artery Dilation to Modest Hypercapnia',
     venue: 'Applied Physiology, Nutrition, and Metabolism',
     year: '2021',
     href: 'https://doi.org/10.1139/apnm-2021-0220',
   },
-  9: {
-    num: 9,
+  10: {
+    num: 10,
     title: 'Exploring Cerebrovascular Function in Osteoarthritis: "Heads-up"',
     venue: 'Physiological Reports',
     year: '2019',
     href: 'https://doi.org/10.14814/phy2.14212',
   },
-  10: {
-    num: 10,
+  11: {
+    num: 11,
     title:
       'Perception Is All You Need: A Neuroscience Framework for Low Cost Sensorless Gaze in HRI',
     venue: 'arXiv:2604.09829',
     year: '2026',
     href: 'https://arxiv.org/abs/2604.09829',
   },
-  11: {
-    num: 11,
+  12: {
+    num: 12,
     title: 'Pupil Dilation Is Sensitive to Semantic Ambiguity and Acoustic Degradation',
     venue: 'Trends in Hearing',
     year: '2020',

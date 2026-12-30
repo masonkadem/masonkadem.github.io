@@ -21,7 +21,7 @@ const QUICK_LINKS = [
     href: 'https://scholar.google.com/citations?user=DFb3ztIAAAAJ',
     external: true,
   },
-  { label: 'CV', href: './assets/aistudio/Mason_Kadem_CV__3__719e8e93.pdf', external: true },
+  { label: 'CV', href: './assets/aistudio/Kadem_Academic_orig_344ad41f.pdf', external: true },
   {
     label: 'LinkedIn',
     href: 'https://www.linkedin.com/in/mkadem',
@@ -29,7 +29,7 @@ const QUICK_LINKS = [
   },
   {
     label: 'Textbook',
-    href: 'https://campusebookstore.com/searchproduct/ebookdetail.aspx?ID=9740529',
+    href: 'https://campusebookstore.com/book/EBook/9740529?ID=9740529',
     external: true,
   },
   {
@@ -150,8 +150,8 @@ export default function App() {
           {/* Bio Blurb */}
           <div className="mt-8 space-y-4 text-[16.5px] leading-[1.76] text-slate-800">
             <p>
-              I am an AI researcher, entrepreneur, and educator who received
-              Computer Science PhD training in AI at{' '}
+              I am an AI researcher, entrepreneur, and educator with Computer
+              Science PhD training in AI at{' '}
               <a
                 href="https://www.mcmaster.ca"
                 target="_blank"
@@ -210,11 +210,11 @@ export default function App() {
                 Featured Paper Award
               </a>
               . I have also filed a U.S. provisional patent, raised over
-              $210,000 in independent research and commercialization funding,
+              $230,000 in independent research and commercialization funding,
               published across journals and conferences in AI,
               biomedical engineering, and neuroscience, and authored{' '}
               <a
-                href="https://campusebookstore.com/searchproduct/ebookdetail.aspx?ID=9740529"
+                href="https://campusebookstore.com/book/EBook/9740529?ID=9740529"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-teal-800 hover:text-teal-950 underline underline-offset-4 decoration-teal-800/35 hover:decoration-teal-800"
@@ -253,8 +253,8 @@ export default function App() {
               mechanisms, my technical work combines mechanistic
               interpretability <CiteGroup nums={[1, 2, 3]} /> with neural
               architectures using inductive biases from hemodynamics{' '}
-              <CiteGroup nums={[2, 7, 8, 9]} /> and cognition{' '}
-              <CiteGroup nums={[10, 11]} /> across language and health AI.
+              <CiteGroup nums={[2, 6, 7, 9, 10]} /> and cognition{' '}
+              <CiteGroup nums={[11, 12]} /> across language and health AI.
             </p>
 
             <p>
@@ -262,9 +262,9 @@ export default function App() {
               yet is rarely trusted in clinical settings. I build black-box and
               white-box auditing methods for health AI, strengthening wearable
               and ambient physiological signal fusion{' '}
-              <CiteGroup nums={[2, 3, 4]} /> as well as interpretable clinical
-              decision support and human-AI collaboration{' '}
-              <CiteGroup nums={[5, 6]} />.
+              <CiteGroup nums={[2, 3, 4]} />, interpretable clinical decision
+              support <CiteGroup nums={[3, 5, 6, 7]} />, and human-AI
+              collaboration <CiteGroup nums={[8]} />.
             </p>
           </div>
         </section>
@@ -301,7 +301,7 @@ export default function App() {
               </h3>
 
               <p className="mt-2 text-[16.5px] leading-[1.76] text-slate-800">
-                A roguelike math deckbuilder I created.
+                A math game that teaches convex optimization.
               </p>
 
               <div className="mt-3 text-xs font-mono">
@@ -398,8 +398,8 @@ export default function App() {
               <p className="mt-1 text-sm leading-relaxed text-slate-700">
                 Host of McMaster University&rsquo;s{' '}
                 <em className="italic">Rethinking Mobility in Aging</em> podcast
-                series on Apple Podcasts, interviewing faculty and graduate
-                researchers on aging, mobility, and human-centered technology.
+                series on Apple Podcasts, interviewing researchers on aging,
+                mobility, AI, and human-centered technology.
               </p>
             </article>
           </div>
@@ -420,7 +420,7 @@ export default function App() {
               ·
             </span>
             <a
-              href="./assets/aistudio/Mason_Kadem_CV__3__719e8e93.pdf"
+              href="./assets/aistudio/Kadem_Academic_orig_344ad41f.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-teal-800 transition-colors"
