@@ -243,28 +243,37 @@ export default function App() {
 
           <div className="space-y-4 text-[16.5px] leading-[1.76] text-slate-800">
             <p>
-              Neural networks are growing more capable on their own, but we do
-              not understand their internal mechanisms. Understanding how these
-              mechanisms drive decisions, or mechanistic interpretability,
-              enables (1) accountability and control in high-stakes domains, (2)
-              the study of digital brains and the emergence of cognition, and
-              (3) discovery of new knowledge when AI systems outperform humans.
-              Because biological systems have measurable ground-truth
-              mechanisms, my technical work combines mechanistic
-              interpretability <CiteGroup nums={[1, 2, 3]} /> with neural
-              architectures using inductive biases from hemodynamics{' '}
-              <CiteGroup nums={[2, 6, 7, 9, 10]} /> and cognition{' '}
-              <CiteGroup nums={[11, 12]} /> across language and health AI.
+              Deep neural networks can match experts on many tasks, but are
+              rarely trusted in high-stakes domains, in part because they can be
+              right for the wrong reasons and in part because we do not
+              understand their internal mechanisms. Understanding these
+              models&rsquo; decision-making processes, or mechanistic
+              interpretability, enables (1) accountability, safety, and control
+              in high-stakes domains, (2) the study of digital brains and the
+              emergence of cognition, and (3) discovery of new knowledge when AI
+              systems outperform humans.
             </p>
 
             <p>
-              In healthcare, AI is outperforming clinicians on diagnostic tasks
-              yet is rarely trusted in clinical settings. I build black-box and
-              white-box auditing methods for health AI, strengthening wearable
-              and ambient physiological signal fusion{' '}
-              <CiteGroup nums={[2, 3, 4]} />, interpretable clinical decision
-              support <CiteGroup nums={[3, 5, 6, 7]} />, and human-AI
-              collaboration <CiteGroup nums={[8]} />.
+              To improve trust in deep networks, I develop methods for their
+              understanding, design, and audit across language and health AI.
+              Because biological systems have measurable ground-truth
+              mechanisms, my technical work combines mechanistic
+              interpretability <CiteGroup nums={[1, 2, 3]} /> with neural
+              architectures grounded in principles from hemodynamics{' '}
+              <CiteGroup nums={[2, 6, 7, 9, 10]} /> and cognition{' '}
+              <CiteGroup nums={[11, 12]} />. When white-box access is missing, I
+              develop causal black-box auditing methods that rely on physical
+              laws.
+            </p>
+
+            <p>
+              I also extend these methods to health AI, strengthening multimodal
+              physiological signal fusion <CiteGroup nums={[2, 3, 4]} />,
+              interpretable clinical decision support{' '}
+              <CiteGroup nums={[3, 5, 6, 7]} />, and human-AI collaboration{' '}
+              <CiteGroup nums={[8]} />. My research contributes to AI safety and
+              AI for high-stakes decision-making.
             </p>
           </div>
         </section>
